@@ -4,9 +4,9 @@ description: >-
   cached network images, an infinite carousel strip, and a full-screen
   zoomable photo viewer.
 version: 1.0.0
-homepage: https://github.com/user/quick_carousel_grid
-repository: https://github.com/user/quick_carousel_grid
-issue_tracker: https://github.com/user/quick_carousel_grid/issues
+homepage: https://github.com/tusharbhambere/quick_carousel_grid
+repository: https://github.com/tusharbhambere/quick_carousel_grid
+issue_tracker: https://github.com/tusharbhambere/quick_carousel_grid/issues
 
 topics:
   - carousel
