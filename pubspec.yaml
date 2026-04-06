@@ -1,0 +1,44 @@
+name: quick_carousel_grid
+description: >-
+  A Flutter widget that displays image thumbnails in a compact grid with
+  cached network images, an infinite carousel strip, and a full-screen
+  zoomable photo viewer.
+version: 1.0.0
+homepage: https://github.com/user/quick_carousel_grid
+repository: https://github.com/user/quick_carousel_grid
+issue_tracker: https://github.com/user/quick_carousel_grid/issues
+
+topics:
+  - carousel
+  - gallery
+  - image-grid
+  - photo-viewer
+
+environment:
+  sdk: ^3.0.0
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.3.0
+  photo_view: ^0.15.0
+  infinite_carousel: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+#   - family: Schyler
+#     fonts:
+#       - asset: fonts/Schyler-Regular.ttf
+#       - asset: fonts/Schyler-Italic.ttf
+#         style: italic
+#   - family: Trajan Pro
+#     fonts:
+#       - asset: fonts/TrajanPro.ttf
+#       - asset: fonts/TrajanPro_Bold.ttf
+#         weight: 700
+#
+# For details regarding fonts in packages, see
+# https://flutter.dev/custom-fonts/#from-packages
